@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">08projeto_exercicio1</string>
+    <string name="Comprar">Comprar</string>
+    <string name="Voltar">Voltar</string>
+    <string name="Valor">Valor</string>
+    <string name="comum">Comum</string>
+    <string name="vip">Vip</string>
+</resources>
